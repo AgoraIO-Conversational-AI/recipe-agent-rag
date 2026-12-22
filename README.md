@@ -15,6 +15,8 @@ STT → RAG LLM → TTS pipeline immediately. Retrieval is real code; generation
 mocked. Swap `CORPUS` and `retrieve()` in `server/src/llm.py` for a real vector
 store when you are ready.
 
+> **Conversational AI Engine v3.** This recipe uses the v3 API through the Agora Agents Python SDK beta, `agora-agents==3.0.0b1`. pip installs a prerelease only when it is pinned exactly, as in `server/requirements.txt`. For the v2 version of this recipe, use the [`v2` branch](https://github.com/AgoraIO-Conversational-AI/recipe-agent-rag/tree/v2) or pass `--engine-version 2` to the Agora CLI.
+
 ## Prerequisites
 
 - [Python 3.10+](https://www.python.org/)
